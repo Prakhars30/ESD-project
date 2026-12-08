@@ -1,5 +1,0 @@
-target/
-.idea/
-*.iml
-# keep your Google client secret out of git:
-src/main/resources/application.properties
